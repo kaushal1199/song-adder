@@ -1,0 +1,15 @@
+# personal: your folder path, your song list, logs
+config.json
+library_index.json
+sync_failures.txt
+server.log
+.tmp/
+# built by install.sh
+.venv/
+Song Adder.app/
+__pycache__/
+.DS_Store
+# local design notes
+PRODUCT.md
+.impeccable/
+*.mp3
